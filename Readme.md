@@ -16,11 +16,15 @@ Our website’s theming system, which allows individual chapters to customize th
 #### Proposal Document
 Inside Learning-Unlimited Folder
 
+
 ## Organization: Tiled
 
-### Project Title: 
+### Project Title: Enhanced World Editing
 
 #### Proposal Summary
+
+Tiled 1.2 added displaying multiple maps within the same view by setting up a World. Since Tiled 1.4, a basic "World Tool" was added, which enabled basic editing of the world. This project is about making several improvements to the world editing functionality.
+
 
 #### Proposal Document
 Inside Tiled Folder
