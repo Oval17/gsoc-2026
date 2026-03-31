@@ -31,11 +31,11 @@ Inside Tiled Folder
 
 ## Organization: Tiled
 
-### Project Title: 
+### Project Title: New Cross-platform Style
 
 #### Proposal Summary
 
-
+Tiled currently ships with "Tiled Fusion", a cross-platform style introduced in Tiled 0.17. While it has served us well, it is showing its age. This project is about creating and polishing a modern replacement style with improved readability, consistent spacing, and better configurability across platforms
 
 #### Proposal Document
 Inside Tiled Folder
